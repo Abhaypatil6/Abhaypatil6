@@ -1,118 +1,124 @@
-<h1 align="center">Hi 👋, I'm Abhay Patil</h1>
-<h3 align="center">AI & Data Science Engineer | Machine Learning | Backend Systems</h3>
-
 <p align="center">
-Building intelligent systems, scalable APIs and machine learning applications.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+I'm+Abhay+Patil;AI+%26+Data+Science+Engineer;Machine+Learning+%7C+Backend+Systems;Building+Intelligent+Systems" />
 </p>
 
 ---
 
-## 🚀 About Me
-
-🎓 B.E. Artificial Intelligence & Data Science — Terna Engineering College
-🧠 Passionate about **Machine Learning, NLP, Distributed Systems and Backend Engineering**
-⚙️ Interested in **ML systems, scalable backend architectures and data-driven products**
+<p align="center">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="450"/>
+</p>
 
 ---
 
-## 🔥 Current Focus
+# 🚀 About Me
 
-• Machine Learning Systems
-• NLP & Embedding Models
-• Backend Engineering & Microservices
-• MLOps & Model Deployment
+🎓 **Artificial Intelligence & Data Science Engineer**
+📍 India
+
+I build **machine learning systems, backend APIs and intelligent applications**.
+Interested in **ML systems, NLP, distributed systems and scalable backend architecture**.
 
 ---
 
-## 🧰 Tech Stack
+# 🧠 Current Focus
 
-### Programming Languages
+⚡ Machine Learning Systems
+⚡ NLP & Embeddings
+⚡ Backend Engineering
+⚡ MLOps & Model Deployment
 
-Python • Java • SQL
+---
 
-### Machine Learning & AI
+# 🛠 Tech Stack
 
-Scikit-learn • XGBoost • PyTorch • Transformers • Feature Engineering
+### Programming
 
-### Data Science
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,sql"/>
+</p>
 
-Pandas • NumPy • Data Analysis • Statistical Analysis
+### Machine Learning
 
-### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
+</p>
 
-FastAPI • Spring Boot • REST APIs • Microservices
+Scikit-learn • XGBoost • Transformers • Feature Engineering
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,spring"/>
+</p>
 
 ### Databases
 
-PostgreSQL • MySQL • Redis
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis"/>
+</p>
 
 ### DevOps & Cloud
 
-Docker • AWS (EC2, S3, RDS) • MLflow • Git
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,git"/>
+</p>
 
 ---
 
-# 📌 Featured Projects
+# ⭐ Featured Projects
 
-## 🧠 Intelligent Log Analysis & Error Clustering System
+## 🧠 Intelligent Log Analysis & Error Clustering
 
-Embedding-based system that groups recurring production errors and retrieves similar issues automatically.
+Embedding-based system that groups recurring production errors.
 
-**Tech Stack**
+**Stack**
 
 Python • FastAPI • PostgreSQL • Redis • Docker • AWS
 
 **Highlights**
 
-• Semantic similarity detection using embeddings
-• Clustering of recurring production errors
-• Redis caching for faster repeated queries
-• Containerized deployment on AWS
+• Semantic similarity detection
+• Automatic issue retrieval
+• Redis caching for performance
+• Containerized deployment
 
 ---
 
-## 🛡 MisinfoGuard — Misinformation Detection System
+## 🛡 MisinfoGuard — Misinformation Detection
 
-End-to-end NLP pipeline to detect misinformation using semantic embeddings and classification.
+End-to-end NLP pipeline for detecting misinformation.
 
-**Tech Stack**
+**Stack**
 
 Python • Sentence Transformers • Scikit-learn • FastAPI
 
-**Highlights**
+**Features**
 
-• Text embedding generation
-• Machine learning classification pipeline
-• Model evaluation using Precision, Recall, F1-score
+• Embedding-based classification
+• Precision / Recall / F1 evaluation
 • Real-time inference API
 
 ---
 
 ## 📊 Customer Churn Prediction
 
-Machine learning system for predicting customer churn and extracting business insights.
+Machine learning model predicting customer churn and extracting business insights.
 
-**Tech Stack**
+**Stack**
 
 Python • Pandas • XGBoost • Scikit-learn
-
-**Highlights**
-
-• End-to-end data cleaning and feature engineering
-• Model comparison across algorithms
-• Feature importance analysis to identify churn drivers
 
 ---
 
 # 🏆 Achievements
 
-🏅 GenAI Hackathon Mumbai — Top 75 out of 418+ teams
-🏅 Mumbai Hacks — Built AI misinformation detection system
-🏅 Smart India Hackathon — Institute level selection
+🏅 **GenAI Hackathon Mumbai** — Top 75 / 418+ teams
+🏅 **Mumbai Hacks** — AI misinformation detection system
+🏅 **Smart India Hackathon** — Institute level selection
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Abhaypatil6&show_icons=true&theme=tokyonight"/>
@@ -138,15 +144,28 @@ Python • Pandas • XGBoost • Scikit-learn
 
 # 🌐 Connect With Me
 
-📧 Email
-[patilabhay0604@gmail.com](mailto:patilabhay0604@gmail.com)
+<p align="center">
 
-💼 LinkedIn
-https://linkedin.com/in/abhaypatil6
+<a href="mailto:patilabhay0604@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-🐙 GitHub
-https://github.com/Abhaypatil6
+<a href="https://linkedin.com/in/abhaypatil6">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/Abhaypatil6">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
 
 ---
 
-⭐ Always interested in collaborating on **AI, Machine Learning, Backend Systems and Open Source projects**
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Abhaypatil6&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
+
+---
+
+⭐ Always interested in collaborating on **AI, ML, backend systems and open-source projects**
