@@ -1,9 +1,9 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Abhay%20Patil&fontSize=50&fontColor=ffffff&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:1a2a6c,50:b21f1f,100:fdbb2d&text=Abhay%20Patil&fontSize=60&fontColor=ffffff&animation=fadeIn"/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00E6FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Engineer;Machine+Learning+Systems;Backend+Developer;Building+Intelligent+Applications"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=AI+%26+Data+Science+Engineer;Machine+Learning+Developer;Backend+Systems+Engineer;Building+Intelligent+Applications"/>
 </p>
 
 ---
@@ -12,25 +12,24 @@
 <tr>
 <td width="50%">
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-• AI & Data Science Engineering Student
-• Interested in Machine Learning & NLP
-• Building scalable backend systems
-• Passionate about intelligent applications
+🎓 Artificial Intelligence & Data Science Engineer
 
-### ⚡ Current Focus
+⚡ Passionate about building **AI systems and scalable backend architectures**
 
-Machine Learning Systems
-Backend Architecture
-Model Deployment
-MLOps
+💡 Interested in:
+
+• Machine Learning Systems
+• NLP & Embeddings
+• Distributed Backend Systems
+• MLOps & Cloud Deployment
 
 </td>
 
 <td width="50%">
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="100%">
+<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="100%">
 
 </td>
 </tr>
@@ -38,7 +37,7 @@ MLOps
 
 ---
 
-# 🧰 Tech Stack
+# 🧠 Tech Stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,sql,pytorch,tensorflow,fastapi,spring,postgres,mysql,redis,docker,aws,git"/>
@@ -46,18 +45,19 @@ MLOps
 
 ---
 
-# ⭐ Featured Projects
+# 🚀 Featured Projects
 
 <table>
 <tr>
+
 <td width="50%">
 
-### 🧠 Log Analysis & Error Clustering
+### 🧠 Intelligent Log Analysis
 
-Embedding-based system that groups recurring production errors.
+Embedding based system that clusters production errors.
 
-Tech
-Python • FastAPI • PostgreSQL • Redis • Docker • AWS
+Stack
+Python • FastAPI • Redis • PostgreSQL • Docker • AWS
 
 </td>
 
@@ -65,36 +65,39 @@ Python • FastAPI • PostgreSQL • Redis • Docker • AWS
 
 ### 🛡 MisinfoGuard
 
-Machine learning pipeline to detect misinformation using NLP embeddings.
+AI system detecting misinformation using semantic embeddings.
 
-Tech
-Python • Sentence Transformers • Scikit-learn • FastAPI
+Stack
+Python • Transformers • Scikit-learn • FastAPI
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%">
 
 ### 📊 Customer Churn Prediction
 
-ML system predicting churn and identifying business drivers.
+Machine learning model identifying churn drivers.
 
-Tech
-Python • Pandas • XGBoost • Scikit-learn
+Stack
+Python • Pandas • XGBoost
 
 </td>
 
 <td width="50%">
 
-### ⚙ Backend Order Processing
+### ⚙ Scalable Order Processing
 
-High-concurrency backend system with caching and async processing.
+High-concurrency backend system with caching.
 
-Tech
+Stack
 Java • Spring Boot • PostgreSQL • Redis
 
 </td>
+
 </tr>
 </table>
 
@@ -103,29 +106,35 @@ Java • Spring Boot • PostgreSQL • Redis
 # 🏆 Achievements
 
 🏅 GenAI Hackathon Mumbai — Top 75 / 418+ teams
+
 🏅 Mumbai Hacks — AI misinformation detection system
+
 🏅 Smart India Hackathon — Institute level selection
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Abhaypatil6&show_icons=true&theme=tokyonight"/>
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhaypatil6&theme=tokyonight"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abhaypatil6&show_icons=true&theme=radical"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhaypatil6&theme=radical"/>
+</p>
+
+<p align="center">
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhaypatil6&layout=compact&theme=radical"/>
 </p>
 
 ---
 
-# 📈 Contribution Graph
+# 📈 Contribution Activity
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhaypatil6&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhaypatil6&theme=react-dark"/>
 </p>
 
 ---
 
-# 🐍 Contribution Snake
+# 🐍 Contribution Snake Animation
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
@@ -138,7 +147,7 @@ Java • Spring Boot • PostgreSQL • Redis
 <p align="center">
 
 <a href="mailto:patilabhay0604@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://linkedin.com/in/abhaypatil6">
@@ -154,13 +163,9 @@ Java • Spring Boot • PostgreSQL • Redis
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Abhaypatil6&label=Profile%20Views&color=blue&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=Abhaypatil6&label=Profile%20Views&color=blueviolet&style=flat"/>
 </p>
 
 <p align="center">
-⭐ Always interested in collaborating on AI, Machine Learning, and backend systems
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:fdbb2d,50:b21f1f,100:1a2a6c&section=footer"/>
 </p>
