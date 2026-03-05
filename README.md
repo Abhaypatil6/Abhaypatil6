@@ -25,68 +25,34 @@
 
 <table>
 <tr>
-<td width="55%">
+<td width="60%">
 
-```javascript
-const abhay = {
-  role: "AI & Data Science Engineer",
-  location: "India 🇮🇳",
-  focus: "Building intelligent and scalable AI systems",
+🎓 **Artificial Intelligence & Data Science Engineer**
 
-  ai_ml: [
-    "PyTorch",
-    "TensorFlow",
-    "Scikit-learn",
-    "Transformers",
-    "NLP",
-    "Embeddings"
-  ],
+I build **machine learning systems and scalable backend architectures** that bring AI models from research to production.
 
-  backend: [
-    "FastAPI",
-    "Spring Boot",
-    "REST APIs",
-    "Microservices"
-  ],
+**Interests**
 
-  data: [
-    "PostgreSQL",
-    "MySQL",
-    "Redis",
-    "Pandas",
-    "NumPy"
-  ],
+* Machine Learning Systems
+* Natural Language Processing
+* Backend Engineering
+* Distributed Systems
+* MLOps & Cloud Deployment
 
-  devops: [
-    "Docker",
-    "AWS",
-    "Git",
-    "CI/CD"
-  ],
+**Currently Working With**
 
-  mission: "Bridge the gap between AI research and production systems"
-};
-```
+Python • PyTorch • FastAPI • Spring Boot • PostgreSQL • Docker • AWS
 
 </td>
 
-<td width="45%">
+<td width="40%">
 
-<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="100%">
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Focus-Machine%20Learning-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-Backend%20Systems-red?style=flat-square"/>
-<img src="https://img.shields.io/badge/Focus-MLOps-green?style=flat-square"/>
-
-</p>
+<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="100%"/>
 
 </td>
 </tr>
 </table>
 
----
 
 # 🧠 Tech Arsenal
 
