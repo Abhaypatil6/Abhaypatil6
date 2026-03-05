@@ -1,128 +1,152 @@
-# Hi, I'm Abhay Patil 👋
+<h1 align="center">Hi 👋, I'm Abhay Patil</h1>
+<h3 align="center">AI & Data Science Engineer | Machine Learning | Backend Systems</h3>
 
-AI & Data Science Engineer | Backend & ML Systems Builder
-
-I am an Artificial Intelligence & Data Science engineering student passionate about building intelligent systems, scalable backend services, and machine learning applications.
-
----
-
-## About Me
-
-• AI & Data Science Student at Terna Engineering College (CGPA: 7.72)  
-• Interested in Machine Learning, NLP, and Backend Systems  
-• Experience with model deployment, microservices, and cloud infrastructure  
-• Hackathon participant and builder of real-world AI systems  
+<p align="center">
+Building intelligent systems, scalable APIs and machine learning applications.
+</p>
 
 ---
 
-## Technical Skills
+## 🚀 About Me
 
-### Programming
+🎓 B.E. Artificial Intelligence & Data Science — Terna Engineering College
+🧠 Passionate about **Machine Learning, NLP, Distributed Systems and Backend Engineering**
+⚙️ Interested in **ML systems, scalable backend architectures and data-driven products**
+
+---
+
+## 🔥 Current Focus
+
+• Machine Learning Systems
+• NLP & Embedding Models
+• Backend Engineering & Microservices
+• MLOps & Model Deployment
+
+---
+
+## 🧰 Tech Stack
+
+### Programming Languages
+
 Python • Java • SQL
 
 ### Machine Learning & AI
-Supervised Learning  
-Unsupervised Learning  
-Feature Engineering  
-Model Evaluation  
-Hyperparameter Tuning  
-Neural Networks  
-CNNs  
-Transformers
+
+Scikit-learn • XGBoost • PyTorch • Transformers • Feature Engineering
 
 ### Data Science
-Pandas • NumPy • Scikit-learn • XGBoost  
-Exploratory Data Analysis  
-Statistical Analysis
 
-### Backend & Systems
-FastAPI  
-Spring Boot  
-REST APIs  
-Microservices Architecture
+Pandas • NumPy • Data Analysis • Statistical Analysis
+
+### Backend Development
+
+FastAPI • Spring Boot • REST APIs • Microservices
 
 ### Databases
-PostgreSQL  
-MySQL  
-Redis  
-Query Optimization
+
+PostgreSQL • MySQL • Redis
 
 ### DevOps & Cloud
-Docker  
-AWS (EC2, S3, RDS)  
-MLflow  
-Model Serving
+
+Docker • AWS (EC2, S3, RDS) • MLflow • Git
 
 ---
 
-# Projects
+# 📌 Featured Projects
 
-## Intelligent Log Analysis & Error Clustering System
+## 🧠 Intelligent Log Analysis & Error Clustering System
 
-Built an embedding-based system that automatically groups recurring production errors.
+Embedding-based system that groups recurring production errors and retrieves similar issues automatically.
 
-Tech Stack:
+**Tech Stack**
+
 Python • FastAPI • PostgreSQL • Redis • Docker • AWS
 
-Features:
-• Semantic similarity detection using embeddings  
-• Automated issue retrieval system  
-• Containerized deployment with Docker  
-• Redis caching for performance optimization  
+**Highlights**
+
+• Semantic similarity detection using embeddings
+• Clustering of recurring production errors
+• Redis caching for faster repeated queries
+• Containerized deployment on AWS
 
 ---
 
-## MisinfoGuard — Misinformation Detection System
+## 🛡 MisinfoGuard — Misinformation Detection System
 
-End-to-end NLP pipeline for detecting misinformation using semantic embeddings.
+End-to-end NLP pipeline to detect misinformation using semantic embeddings and classification.
 
-Tech Stack:
-Python • Sentence Transformers • Scikit-learn • FastAPI • Redis • Docker
+**Tech Stack**
 
-Features:
-• Text embedding based classification  
-• Real-time inference API  
-• Model evaluation with Precision, Recall, F1-score  
-• Optimized deployment with caching  
+Python • Sentence Transformers • Scikit-learn • FastAPI
 
----
+**Highlights**
 
-## Customer Churn Prediction & Analysis
-
-Machine learning model to predict customer churn and identify business drivers.
-
-Tech Stack:
-Python • Pandas • Scikit-learn • XGBoost
-
-Features:
-• End-to-end data analysis pipeline  
-• Feature engineering and model comparison  
-• Feature importance analysis for business insights  
+• Text embedding generation
+• Machine learning classification pipeline
+• Model evaluation using Precision, Recall, F1-score
+• Real-time inference API
 
 ---
 
-## Achievements
+## 📊 Customer Churn Prediction
 
-• GenAI Hackathon Mumbai 2025 — Top 75 out of 418+ teams  
-• Mumbai Hacks — Built AI misinformation detection system  
-• Smart India Hackathon — Institute level selection
+Machine learning system for predicting customer churn and extracting business insights.
+
+**Tech Stack**
+
+Python • Pandas • XGBoost • Scikit-learn
+
+**Highlights**
+
+• End-to-end data cleaning and feature engineering
+• Model comparison across algorithms
+• Feature importance analysis to identify churn drivers
 
 ---
 
-## Leadership & Certifications
+# 🏆 Achievements
 
-• Microsoft Learn Student Ambassador (Beta)  
-• Google × Kaggle AI Agents Intensive Program
+🏅 GenAI Hackathon Mumbai — Top 75 out of 418+ teams
+🏅 Mumbai Hacks — Built AI misinformation detection system
+🏅 Smart India Hackathon — Institute level selection
 
 ---
 
-## Connect With Me
+# 📊 GitHub Stats
 
-LinkedIn  
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Abhaypatil6&show_icons=true&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhaypatil6&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhaypatil6&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhaypatil6&theme=tokyo-night"/>
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+📧 Email
+[patilabhay0604@gmail.com](mailto:patilabhay0604@gmail.com)
+
+💼 LinkedIn
 https://linkedin.com/in/abhaypatil6
 
-Email  
-patilabhay0604@gmail.com
-
-GitHub  
+🐙 GitHub
 https://github.com/Abhaypatil6
+
+---
+
+⭐ Always interested in collaborating on **AI, Machine Learning, Backend Systems and Open Source projects**
