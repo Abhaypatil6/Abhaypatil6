@@ -1,135 +1,118 @@
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+I'm+Abhay+Patil;AI+%26+Data+Science+Engineer;Machine+Learning+%7C+Backend+Systems;Building+Intelligent+Systems" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Abhay%20Patil&fontSize=50&fontColor=ffffff&animation=fadeIn"/>
 </p>
-
----
 
 <p align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="450"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00E6FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Engineer;Machine+Learning+Systems;Backend+Developer;Building+Intelligent+Applications"/>
 </p>
 
 ---
 
-# 🚀 About Me
+<table>
+<tr>
+<td width="50%">
 
-🎓 **Artificial Intelligence & Data Science Engineer**
-📍 India
+## 🚀 About Me
 
-I build **machine learning systems, backend APIs and intelligent applications**.
-Interested in **ML systems, NLP, distributed systems and scalable backend architecture**.
+• AI & Data Science Engineering Student
+• Interested in Machine Learning & NLP
+• Building scalable backend systems
+• Passionate about intelligent applications
+
+### ⚡ Current Focus
+
+Machine Learning Systems
+Backend Architecture
+Model Deployment
+MLOps
+
+</td>
+
+<td width="50%">
+
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="100%">
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 🧠 Current Focus
+# 🧰 Tech Stack
 
-⚡ Machine Learning Systems
-⚡ NLP & Embeddings
-⚡ Backend Engineering
-⚡ MLOps & Model Deployment
-
----
-
-# 🛠 Tech Stack
-
-### Programming
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,sql"/>
-</p>
-
-### Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
-</p>
-
-Scikit-learn • XGBoost • Transformers • Feature Engineering
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,spring"/>
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis"/>
-</p>
-
-### DevOps & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,aws,git"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,sql,pytorch,tensorflow,fastapi,spring,postgres,mysql,redis,docker,aws,git"/>
 </p>
 
 ---
 
 # ⭐ Featured Projects
 
-## 🧠 Intelligent Log Analysis & Error Clustering
+<table>
+<tr>
+<td width="50%">
+
+### 🧠 Log Analysis & Error Clustering
 
 Embedding-based system that groups recurring production errors.
 
-**Stack**
-
+Tech
 Python • FastAPI • PostgreSQL • Redis • Docker • AWS
 
-**Highlights**
+</td>
 
-• Semantic similarity detection
-• Automatic issue retrieval
-• Redis caching for performance
-• Containerized deployment
+<td width="50%">
 
----
+### 🛡 MisinfoGuard
 
-## 🛡 MisinfoGuard — Misinformation Detection
+Machine learning pipeline to detect misinformation using NLP embeddings.
 
-End-to-end NLP pipeline for detecting misinformation.
-
-**Stack**
-
+Tech
 Python • Sentence Transformers • Scikit-learn • FastAPI
 
-**Features**
+</td>
+</tr>
 
-• Embedding-based classification
-• Precision / Recall / F1 evaluation
-• Real-time inference API
+<tr>
+<td width="50%">
 
----
+### 📊 Customer Churn Prediction
 
-## 📊 Customer Churn Prediction
+ML system predicting churn and identifying business drivers.
 
-Machine learning model predicting customer churn and extracting business insights.
-
-**Stack**
-
+Tech
 Python • Pandas • XGBoost • Scikit-learn
+
+</td>
+
+<td width="50%">
+
+### ⚙ Backend Order Processing
+
+High-concurrency backend system with caching and async processing.
+
+Tech
+Java • Spring Boot • PostgreSQL • Redis
+
+</td>
+</tr>
+</table>
 
 ---
 
 # 🏆 Achievements
 
-🏅 **GenAI Hackathon Mumbai** — Top 75 / 418+ teams
-🏅 **Mumbai Hacks** — AI misinformation detection system
-🏅 **Smart India Hackathon** — Institute level selection
+🏅 GenAI Hackathon Mumbai — Top 75 / 418+ teams
+🏅 Mumbai Hacks — AI misinformation detection system
+🏅 Smart India Hackathon — Institute level selection
 
 ---
 
-# 📊 GitHub Analytics
+# 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Abhaypatil6&show_icons=true&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhaypatil6&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhaypatil6&layout=compact&theme=tokyonight"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Abhaypatil6&show_icons=true&theme=tokyonight"/>
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhaypatil6&theme=tokyonight"/>
 </p>
 
 ---
@@ -138,6 +121,14 @@ Python • Pandas • XGBoost • Scikit-learn
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhaypatil6&theme=tokyo-night"/>
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
 </p>
 
 ---
@@ -163,9 +154,13 @@ Python • Pandas • XGBoost • Scikit-learn
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Abhaypatil6&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=Abhaypatil6&label=Profile%20Views&color=blue&style=flat"/>
 </p>
 
----
+<p align="center">
+⭐ Always interested in collaborating on AI, Machine Learning, and backend systems
+</p>
 
-⭐ Always interested in collaborating on **AI, ML, backend systems and open-source projects**
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
+</p>
